@@ -53,6 +53,8 @@ try:
         "Accept": "application/json"
     }
 
+    url = viya_url + "/folders/folders/@item"
+
     response = requests.get(
         url,
         headers=headers,
